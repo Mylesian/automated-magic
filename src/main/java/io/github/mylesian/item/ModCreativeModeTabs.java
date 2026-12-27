@@ -24,6 +24,7 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.RAW_BISMUTH);
                         output.accept(ModBlocks.BISMUTH_BLOCK);
                         output.accept(ModBlocks.BISMUTH_ORE);
+                        output.accept(ModBlocks.DEEPSLATE_BISMUTH_ORE);
                     }).build());
 
     public static void register(IEventBus eventBus){

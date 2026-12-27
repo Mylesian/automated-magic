@@ -3,8 +3,6 @@ package io.github.mylesian.automatedmagic;
 import io.github.mylesian.block.ModBlocks;
 import io.github.mylesian.item.ModCreativeModeTabs;
 import io.github.mylesian.item.ModItems;
-import net.minecraft.client.gui.screens.CreateBuffetWorldScreen;
-import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
