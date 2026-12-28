@@ -12,5 +12,11 @@
   "block.automatedmagic.deepslate_bismuth_ore": "Deepslate Bismuth Ore",
   "block.automatedmagic.magic_block": "Magic Block",
 
-  "creativetab.automatedmagic.bismuth": "Bismuth Items"
+  "creativetab.automatedmagic.bismuth": "Bismuth Items",
+
+  "tooltip.automatedmagic.magic_block": "This block is very §9Magical§r",
+  "tooltip.automatedmagic.chisel": "Chisels stone-related blocks into their brick forms.",
+  "tooltip.automatedmagic.radish": "Yummy food!",
+
+  "tooltip.automatedmagic.genericholdshift": "Hold §eShift§r to view info."
 }
