@@ -3,6 +3,7 @@ package io.github.mylesian.automatedmagic;
 import io.github.mylesian.block.ModBlocks;
 import io.github.mylesian.item.ModCreativeModeTabs;
 import io.github.mylesian.item.ModItems;
+import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -53,7 +54,9 @@ public class AutomatedMagic {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES){
+            event.accept(ModItems.CHISEL);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
