@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "automatedmagic:block/bismuth_block",
+    "side": "automatedmagic:block/bismuth_block",
+    "top": "automatedmagic:block/bismuth_block"
+  }
+}

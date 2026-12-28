@@ -11,6 +11,15 @@
   "block.automatedmagic.bismuth_ore": "Bismuth Ore",
   "block.automatedmagic.deepslate_bismuth_ore": "Deepslate Bismuth Ore",
   "block.automatedmagic.magic_block": "Magic Block",
+  "block.automatedmagic.bismuth_stairs": "Bismuth Stairs",
+  "block.automatedmagic.bismuth_slab": "Bismuth Slab",
+  "block.automatedmagic.bismuth_pressure_plate": "Bismuth Pressure Plate",
+  "block.automatedmagic.bismuth_button": "Bismuth Button",
+  "block.automatedmagic.bismuth_fence": "Bismuth Fence",
+  "block.automatedmagic.bismuth_fence_gate": "Bismuth Fence Gate",
+  "block.automatedmagic.bismuth_wall": "Bismuth Wall",
+  "block.automatedmagic.bismuth_door": "Bismuth Door",
+  "block.automatedmagic.bismuth_trapdoor": "Bismuth Trapdoor",
 
   "creativetab.automatedmagic.bismuth": "Bismuth Items",
 
