@@ -1,0 +1,10 @@
+{
+  "values": {
+    "automatedmagic:frostfire_ice": {
+      "burn_time": 800
+    },
+    "automatedmagic:starlight_ashes": {
+      "burn_time": 1200
+    }
+  }
+}

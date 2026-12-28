@@ -35,7 +35,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<MagicBlock> MAGIC_BLOCK = registerBlock("magic_block",
             () -> new MagicBlock(BlockBehaviour.Properties.of()
-                    .strength(2f).sound(SoundType.AMETHYST)));
+                    .strength(2f).sound(SoundType.AMETHYST).noLootTable()));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block){
         DeferredBlock<T> out = BLOCKS.register(name, block);
