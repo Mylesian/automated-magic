@@ -1,4 +1,4 @@
-package io.github.mylesian.item;
+package io.github.mylesian.automatedmagic.item;
 
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;

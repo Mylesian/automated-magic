@@ -1,4 +1,4 @@
-package io.github.mylesian.item.custom;
+package io.github.mylesian.automatedmagic.item.custom;
 
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;

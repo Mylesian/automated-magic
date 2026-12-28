@@ -1,8 +1,8 @@
-package io.github.mylesian.item;
+package io.github.mylesian.automatedmagic.item;
 
 import io.github.mylesian.automatedmagic.AutomatedMagic;
-import io.github.mylesian.item.custom.ChiselItem;
-import io.github.mylesian.item.custom.FuelItem;
+import io.github.mylesian.automatedmagic.item.custom.ChiselItem;
+import io.github.mylesian.automatedmagic.item.custom.FuelItem;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;

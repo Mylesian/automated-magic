@@ -1,7 +1,7 @@
-package io.github.mylesian.item;
+package io.github.mylesian.automatedmagic.item;
 
 import io.github.mylesian.automatedmagic.AutomatedMagic;
-import io.github.mylesian.block.ModBlocks;
+import io.github.mylesian.automatedmagic.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;

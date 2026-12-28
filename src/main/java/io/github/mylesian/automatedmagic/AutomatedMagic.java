@@ -1,8 +1,8 @@
 package io.github.mylesian.automatedmagic;
 
-import io.github.mylesian.block.ModBlocks;
-import io.github.mylesian.item.ModCreativeModeTabs;
-import io.github.mylesian.item.ModItems;
+import io.github.mylesian.automatedmagic.block.ModBlocks;
+import io.github.mylesian.automatedmagic.item.ModCreativeModeTabs;
+import io.github.mylesian.automatedmagic.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 

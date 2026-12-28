@@ -1,8 +1,8 @@
-package io.github.mylesian.block;
+package io.github.mylesian.automatedmagic.block;
 
 import io.github.mylesian.automatedmagic.AutomatedMagic;
-import io.github.mylesian.block.custom.MagicBlock;
-import io.github.mylesian.item.ModItems;
+import io.github.mylesian.automatedmagic.block.custom.MagicBlock;
+import io.github.mylesian.automatedmagic.item.ModItems;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;

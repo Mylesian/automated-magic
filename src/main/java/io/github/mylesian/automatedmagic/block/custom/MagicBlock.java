@@ -1,6 +1,7 @@
-package io.github.mylesian.block.custom;
+package io.github.mylesian.automatedmagic.block.custom;
 
-import io.github.mylesian.item.ModItems;
+import io.github.mylesian.automatedmagic.item.ModItems;
+import io.github.mylesian.automatedmagic.util.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
@@ -17,7 +18,6 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
-import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
@@ -36,11 +36,15 @@ public class MagicBlock extends Block {
 
     @Override
     public void stepOn(Level level, BlockPos pos, BlockState state, Entity entity) {
-        if (entity instanceof ItemEntity itemEntity && itemEntity.getItem().getItem() == ModItems.RAW_BISMUTH.get()){
+        if (entity instanceof ItemEntity itemEntity && isValidItem(itemEntity.getItem())){
             itemEntity.setItem(new ItemStack(Items.DIAMOND, itemEntity.getItem().getCount()));
         }
 
         super.stepOn(level, pos, state, entity);
+    }
+
+    private boolean isValidItem(ItemStack item) {
+        return item.is(ModTags.Items.TRANSFORMABLE_ITEMS);
     }
 
     @Override

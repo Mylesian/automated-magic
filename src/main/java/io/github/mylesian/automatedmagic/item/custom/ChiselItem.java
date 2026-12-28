@@ -1,6 +1,6 @@
-package io.github.mylesian.item.custom;
+package io.github.mylesian.automatedmagic.item.custom;
 
-import io.github.mylesian.block.ModBlocks;
+import io.github.mylesian.automatedmagic.block.ModBlocks;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
@@ -15,7 +15,6 @@ import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 import java.util.Map;
