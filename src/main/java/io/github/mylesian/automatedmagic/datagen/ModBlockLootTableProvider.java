@@ -47,6 +47,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.BISMUTH_FENCE_GATE.get());
         dropSelf(ModBlocks.BISMUTH_WALL.get());
         dropSelf(ModBlocks.BISMUTH_TRAPDOOR.get());
+        dropSelf(ModBlocks.BISMUTH_LAMP.get());
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block pBlock, Item item, float minDrops, float maxDrops){
