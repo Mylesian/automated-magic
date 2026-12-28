@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "automatedmagic:block/magic_block"
+    }
+  }
+}

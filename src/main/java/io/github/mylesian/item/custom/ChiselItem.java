@@ -29,7 +29,7 @@ public class ChiselItem extends Item {
     }
 
     @Override
-    public @NotNull InteractionResult useOn(UseOnContext context){
+    public InteractionResult useOn(UseOnContext context){
         Level level = context.getLevel();
         Block clickedBlock = level.getBlockState(context.getClickedPos()).getBlock();
 
