@@ -2,6 +2,7 @@ package io.github.mylesian.automatedmagic.common;
 
 import io.github.mylesian.automatedmagic.common.registries.BlockRegistries;
 import io.github.mylesian.automatedmagic.common.registries.FluidRegistries;
+import io.github.mylesian.automatedmagic.common.registries.ItemRegistries;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -30,6 +31,7 @@ public class AutomatedMagic {
 
         FluidRegistries.register(modEventBus);
         BlockRegistries.register(modEventBus);
+        ItemRegistries.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -41,6 +43,7 @@ public class AutomatedMagic {
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent
+    @SuppressWarnings("unused")
     public void onServerStarting(ServerStartingEvent event) {
 
     }
