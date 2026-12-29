@@ -1,4 +1,4 @@
-package io.github.mylesian.automatedmagic;
+package io.github.mylesian.automatedmagic.common;
 
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;

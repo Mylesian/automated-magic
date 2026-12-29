@@ -1,4 +1,4 @@
-package io.github.mylesian.automatedmagic;
+package io.github.mylesian.automatedmagic.common;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 
