@@ -2,7 +2,10 @@ package io.github.mylesian.automatedmagic.common.fluids;
 
 import io.github.mylesian.automatedmagic.common.registries.BlockRegistries;
 import io.github.mylesian.automatedmagic.common.registries.FluidRegistries;
+import net.minecraft.sounds.SoundEvents;
+import net.neoforged.neoforge.common.SoundActions;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
+import net.neoforged.neoforge.fluids.FluidType;
 
 public class ArcaneFluid {
     public static final BaseFlowingFluid.Properties PROPERTIES = new BaseFlowingFluid.Properties(
@@ -14,4 +17,14 @@ public class ArcaneFluid {
 
     public static BaseFlowingFluid.Flowing FLOWING = new BaseFlowingFluid.Flowing(PROPERTIES);
     public static BaseFlowingFluid.Source SOURCE= new BaseFlowingFluid.Source(PROPERTIES);
+
+    public static class Type extends FluidType{
+        public Type() {
+            super(Properties.create()
+                    .canExtinguish(true)
+                    .canConvertToSource(false)
+                    .sound(SoundActions.BUCKET_FILL, SoundEvents.BUCKET_FILL)
+                    .sound(SoundActions.BUCKET_EMPTY, SoundEvents.BUCKET_EMPTY));
+        }
+    }
 }
