@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "create:precision_mechanism"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "automatedmagic:arcane_fluid"
+    }
+  ],
+  "results": [
+    {
+      "id": "automatedmagic:machina_component"
+    }
+  ]
+}
