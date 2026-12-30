@@ -10,13 +10,13 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-public class BlockRegistries {
+public class Blocks {
     public static final DeferredRegister.Blocks FLUID_BLOCKS = DeferredRegister.createBlocks(AutomatedMagic.MOD_ID);
 
     public static final DeferredHolder<Block, LiquidBlock> ARCANE_FLUID_BLOCK = FLUID_BLOCKS.register(
             "arcane_fluid_block",
             () -> new LiquidBlock(
-                    FluidRegistries.ARCANE_FLUID.get(),
+                    Fluids.ARCANE_FLUID.get(),
                     BlockBehaviour.Properties.of()
                             .mapColor(MapColor.NONE)
                             .replaceable()

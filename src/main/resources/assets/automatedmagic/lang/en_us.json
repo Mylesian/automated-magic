@@ -7,5 +7,12 @@
   "item.automatedmagic.arcane_fluid_bucket": "Bucket of Liquid Arcana",
   "item.automatedmagic.machina_component": "Machina Component",
 
-  "creativetab.automatedmagic.base": "Automated Magic"
+  "creativetab.automatedmagic.base": "Automated Magic",
+
+  "school.automatedmagic.machina": "Machina",
+
+  "attribute.automatedmagic.machina_spell_power": "Machina Spell Power",
+  "attribute.automatedmagic.machina_magic_resist": "Machina Resistance",
+
+  "tag.item.automatedmagic.machina_focus": "Machina Focus"
 }

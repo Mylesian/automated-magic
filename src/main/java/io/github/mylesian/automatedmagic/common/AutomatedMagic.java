@@ -1,9 +1,9 @@
 package io.github.mylesian.automatedmagic.common;
 
-import io.github.mylesian.automatedmagic.common.registries.BlockRegistries;
-import io.github.mylesian.automatedmagic.common.registries.CreativeTabRegistries;
-import io.github.mylesian.automatedmagic.common.registries.FluidRegistries;
-import io.github.mylesian.automatedmagic.common.registries.ItemRegistries;
+import io.github.mylesian.automatedmagic.common.registries.Blocks;
+import io.github.mylesian.automatedmagic.common.registries.CreativeTabs;
+import io.github.mylesian.automatedmagic.common.registries.Fluids;
+import io.github.mylesian.automatedmagic.common.registries.Items;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -30,10 +30,10 @@ public class AutomatedMagic {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
-        FluidRegistries.register(modEventBus);
-        BlockRegistries.register(modEventBus);
-        ItemRegistries.register(modEventBus);
-        CreativeTabRegistries.register(modEventBus);
+        Fluids.register(modEventBus);
+        Blocks.register(modEventBus);
+        Items.register(modEventBus);
+        CreativeTabs.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);

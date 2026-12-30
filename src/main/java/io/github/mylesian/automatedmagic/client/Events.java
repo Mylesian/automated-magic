@@ -1,7 +1,7 @@
 package io.github.mylesian.automatedmagic.client;
 
 import io.github.mylesian.automatedmagic.common.AutomatedMagic;
-import io.github.mylesian.automatedmagic.common.registries.FluidRegistries;
+import io.github.mylesian.automatedmagic.common.registries.Fluids;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.FastColor;
 import net.neoforged.api.distmarker.Dist;
@@ -10,11 +10,8 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent;
 import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
 
-import javax.annotation.ParametersAreNonnullByDefault;
-
-@EventBusSubscriber(modid = AutomatedMagic.MOD_ID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = AutomatedMagic.MOD_ID, value = Dist.CLIENT) @SuppressWarnings("unused")
 public class Events {
     @SubscribeEvent
     static void onRegisterClientExtensionsEvent(RegisterClientExtensionsEvent event){
@@ -44,7 +41,7 @@ public class Events {
                         return FastColor.ABGR32.color(255, 91, 10, 228);
                     }
                 },
-                FluidRegistries.ARCANE_FLUID_TYPE
+                Fluids.ARCANE_FLUID_TYPE
         );
     }
 
