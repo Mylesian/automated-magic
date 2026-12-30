@@ -1,6 +1,5 @@
 package io.github.mylesian.automatedmagic.common.datagen.providers;
 
-import com.simibubi.create.api.data.recipe.MixingRecipeGen;
 import com.simibubi.create.api.data.recipe.ProcessingRecipeGen;
 import io.github.mylesian.automatedmagic.common.datagen.providers.processing.ModMixingRecipeGen;
 import net.minecraft.core.HolderLookup;
@@ -23,7 +22,7 @@ public class ModRecipeProvider extends RecipeProvider {
         super(output, registries);
     }
 
-    @Override
+    @Override @ParametersAreNonnullByDefault
     protected void buildRecipes(RecipeOutput recipeOutput) {
 
     }

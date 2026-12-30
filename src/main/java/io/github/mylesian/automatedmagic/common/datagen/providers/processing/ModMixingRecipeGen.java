@@ -11,7 +11,7 @@ import net.minecraft.data.PackOutput;
 import java.util.concurrent.CompletableFuture;
 
 public class ModMixingRecipeGen extends MixingRecipeGen {
-
+@SuppressWarnings("unused")
     GeneratedRecipe
 
     ARCANE_FLUID = create("arcane_fluid", b -> b.require(ItemRegistry.ARCANE_ESSENCE.get())
