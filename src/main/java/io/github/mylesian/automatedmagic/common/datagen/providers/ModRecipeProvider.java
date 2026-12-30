@@ -1,6 +1,7 @@
 package io.github.mylesian.automatedmagic.common.datagen.providers;
 
 import com.simibubi.create.api.data.recipe.ProcessingRecipeGen;
+import io.github.mylesian.automatedmagic.common.datagen.providers.processing.ModFillingRecipeGen;
 import io.github.mylesian.automatedmagic.common.datagen.providers.processing.ModMixingRecipeGen;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.CachedOutput;
@@ -29,6 +30,7 @@ public class ModRecipeProvider extends RecipeProvider {
 
     public static void addProcessing(DataGenerator gen, PackOutput packOutput, CompletableFuture<HolderLookup.Provider> registries){
         GENERATORS.add(new ModMixingRecipeGen(packOutput, registries));
+        GENERATORS.add(new ModFillingRecipeGen(packOutput, registries));
 
         gen.addProvider(true, new DataProvider() {
             @Override @NotNull @ParametersAreNonnullByDefault

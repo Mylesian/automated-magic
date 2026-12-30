@@ -15,5 +15,6 @@ public class ModItemModelProvider extends ItemModelProvider {
     @Override
     protected void registerModels() {
         basicItem(ItemRegistries.ARCANE_FLUID_BUCKET.get());
+        basicItem(ItemRegistries.MACHINA_COMPONENT.get());
     }
 }

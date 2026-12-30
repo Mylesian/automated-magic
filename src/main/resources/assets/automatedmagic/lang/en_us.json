@@ -4,5 +4,8 @@
 
   "fluid_type.automatedmagic.arcane_fluid": "Liquid Arcana",
 
-  "item.automatedmagic.arcane_fluid_bucket": "Bucket of Liquid Arcana"
+  "item.automatedmagic.arcane_fluid_bucket": "Bucket of Liquid Arcana",
+  "item.automatedmagic.machina_component": "Machina Component",
+
+  "creativetab.automatedmagic.base": "Automated Magic"
 }

@@ -1,6 +1,7 @@
 package io.github.mylesian.automatedmagic.common;
 
 import io.github.mylesian.automatedmagic.common.registries.BlockRegistries;
+import io.github.mylesian.automatedmagic.common.registries.CreativeTabRegistries;
 import io.github.mylesian.automatedmagic.common.registries.FluidRegistries;
 import io.github.mylesian.automatedmagic.common.registries.ItemRegistries;
 import org.slf4j.Logger;
@@ -32,6 +33,7 @@ public class AutomatedMagic {
         FluidRegistries.register(modEventBus);
         BlockRegistries.register(modEventBus);
         ItemRegistries.register(modEventBus);
+        CreativeTabRegistries.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);

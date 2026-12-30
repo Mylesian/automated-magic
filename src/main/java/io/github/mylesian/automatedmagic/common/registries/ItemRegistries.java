@@ -12,6 +12,8 @@ public class ItemRegistries {
 
     public static DeferredHolder<Item, BucketItem> ARCANE_FLUID_BUCKET = ITEMS.register("arcane_fluid_bucket",
             () -> new BucketItem(FluidRegistries.ARCANE_FLUID.get(), new Item.Properties()));
+    public static DeferredHolder<Item, Item> MACHINA_COMPONENT = ITEMS.register("machina_component",
+            () -> new Item(new Item.Properties()));
 
     public static void register(IEventBus bus){
         ITEMS.register(bus);
