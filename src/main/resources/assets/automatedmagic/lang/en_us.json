@@ -2,7 +2,7 @@
   "automatedmagic.configuration.section.automatedmagic.common.toml": "Automated Magic Configs",
   "automatedmagic.configuration.section.automatedmagic.common.toml.title": "Automated Magic Configs",
 
-  "fluid_type.automatedmagic.arcane_fluid": "Arcane Fluid",
+  "fluid_type.automatedmagic.arcane_fluid": "Liquid Arcana",
 
-  "item.automatedmagic.arcane_fluid_bucket": "Arcane Fluid Bucket"
+  "item.automatedmagic.arcane_fluid_bucket": "Bucket of Liquid Arcana"
 }
